@@ -1,0 +1,53 @@
+Professional Overview
+I am Rituraj Ghosh, a Data Scientist with 1.5+ years of professional experience in statistical modeling, predictive analytics, credit risk modeling, and applied machine learning. I have worked across financial services, risk management, and product analytics, delivering interpretable, scalable, and high-impact solutions. My expertise spans Python, R, SQL, and advanced statistical methods, with end-to-end involvement in model development, validation, deployment, and monitoring.
+
+I have also gained practical exposure to Generative AI (GenAI), Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG) pipelines, integrating frameworks like LangChain into real-world applications.
+
+Education
+- M.Sc. in Quality Management Science – Indian Statistical Institute, Bangalore (2021–2023)
+  Coursework: Multivariate Data Analysis, Regression, SPC, Six Sigma, Reliability
+- M.Sc. in Energy Science – IIT Bombay (2018–2021)
+- B.Sc. in Physics (Honours) – Krishnath College, Berhampore (2014–2017)
+
+Work Experience
+Data Scientist – Blackstraw.AI (May 2024 – June 2025)
+- I developed predictive models for inventory forecasting & optimization across 115M+ rows of retail data.
+- I engineered advanced features (lag variables, holiday indicators, clustering) to boost accuracy.
+- I implemented LightGBM regression with log transformation, outlier removal, lag tuning.
+- I achieved MAPE reduction from ~300% baseline to 36–49% using walk-forward validation.
+- I supported deployment readiness and cost-saving audit planning.
+
+Product Data Science Intern – MBB Labs Pvt. Ltd (Feb 2023 – Aug 2023)
+- I designed and tuned credit risk models (Logistic Regression, Random Forest, XGBoost) for SME lending.
+- I engineered domain-informed features, validated with AUC-ROC and KS statistics, improving risk segmentation.
+- I applied AI/ML to Transaction Monitoring & Name Screening, reducing false alerts in suspicious activity detection.
+- I worked with domain analysts to validate ML-driven solutions for compliance efficiency.
+
+Projects
+- Cricket Analytics – I built score prediction models for IPL matches using regression, including second-innings target estimation.
+- US Housing Market Analysis – I conducted EDA & regression modeling for housing prices based on socio-economic & property variables.
+- Credit Risk Modeling (End-to-End) –
+  - I performed preprocessing with WoE/IV analysis and classing
+  - I built a PD model with logistic regression & feature selection
+  - I developed a scorecard & monitored PSI
+  - I built EAD & LGD models using recovery rates and CCF calculation
+
+Core Skills
+- Programming & Tools: Python, R, SQL, Matlab, Minitab
+- Statistical Methods: Hypothesis Testing, Regression, PCA, Time Series, Survival Analysis
+- Machine Learning: Logistic Regression, Decision Trees, Random Forest, Boosting (XGBoost, CatBoost), KNN, Naïve Bayes, Deep Learning
+- GenAI / NLP: LLMs (OpenAI, Cohere), LangChain, Prompt Engineering, RAG Pipelines
+- Libraries: Pandas, Numpy, Scikit-learn, TensorFlow, PyTorch, NLTK, Matplotlib, Seaborn
+
+Certifications
+- Machine Learning Specialization (Coursera)
+- Python for Data Science and Machine Learning (Udemy)
+
+Achievements
+- AIR 3 – ISI MS-QMS Entrance (2021)
+- AIR 1206 – IIT-JAM (2018)
+- 96.1 Percentile in Mathematics – ASSET Test (2008)
+- 2nd Place – District Athletic Championship (2013)
+
+Languages
+English, Bengali, Hindi
